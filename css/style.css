@@ -154,8 +154,8 @@ canvas {
   background-color: rgb(11, 187, 227);
   color: white;
   border: none;
-  width: 10px;           /* Add width */
-  height: 10px;
+  width: 18px;           /* Add width */
+  height: 18px;
   border-radius: 50%;
   cursor: pointer;
   z-index: 10;
@@ -213,29 +213,6 @@ canvas {
   color: #000000; /* Darker text for contrast */
   overflow-y: auto; /* scroll if content overflows */
 }
-
-.popupModal {
-  position: fixed;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  width: 90vw;
-  max-width: 400px;
-  height: auto;
-  max-height: 80vh;
-  display: none;
-  background: linear-gradient(135deg, #f7f7f7, #e0e0e0); /* Soft gradient */
-  padding: 24px;
-  border-radius: 16px; /* More modern curve */
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2); /* Deeper modern shadow */
-  z-index: 1000;
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  color: #333; /* Softer black for better UX */
-  overflow-y: auto;
-  transition: opacity 0.3s ease, transform 0.3s ease;
-  opacity: 0;
-}
-
 
 .popupModal2 {
   position: fixed;
