@@ -1,0 +1,60 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>WhereTo</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Trirong">
+<style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      height: 100%;
+    }
+    canvas {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+   <script type="importmap">
+			{
+				"imports": {
+					"three": "https://cdn.jsdelivr.net/npm/three@0.161/build/three.module.js",
+          "jsm/": "https://cdn.jsdelivr.net/npm/three@0.161/examples/jsm/"
+        }
+			}
+		</script>
+    <script type="module" src="./js/contact.js"></script>
+    <div class="top-header">
+      <h1 class="p2">WhereTo</h1>
+      
+      <div class="tab-bar">
+        <button class="tab-button active" id= "earth" onclick="showTab('earth')">Earth</button>
+        <button class="tab-button active" id="about" onclick="showTab('about')">About</button>
+        <button class="tab-button" id="faq" onclick="showTab('faq')">FAQ</button>
+        <button class="tab-button" id= "contact" onclick="showTab('contact us')">Contact Us</button>
+      </div>
+
+    <div class="aboutWindow" id="aboutWindow" style="max-width: 400px; margin: auto;">
+      <p> Feel free to reach out using the form below.</p>
+      <form style="display: flex; flex-direction: column; align-items: center; gap: 10px; padding-top: 20px;">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name" required style="width: 250px;">
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="Your email" required style="width: 250px;">
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Your message" required style="width: 250px;"></textarea>
+
+        <button type="submit" style="width: 100px;">Send</button>
+      </form>
+</div>
+
+    </div>
+    
+    
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>WhereTo</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      height: 100%;
+    }
+    canvas {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+   <script type="importmap">
+			{
+				"imports": {
+					"three": "https://cdn.jsdelivr.net/npm/three@0.161/build/three.module.js",
+          "jsm/": "https://cdn.jsdelivr.net/npm/three@0.161/examples/jsm/"
+        }
+			}
+		</script>
+    <script type="module" src="./js/about.js"></script>
+    <div class="top-header">
+      <h1 class="p2">WhereTo</h1>
+      
+      <div class="tab-bar">
+        <button class="tab-button active" id= "earth" onclick="showTab('earth')">Earth</button>
+        <button class="tab-button active" id="about" onclick="showTab('about')">About</button>
+        <button class="tab-button" id="faq" onclick="showTab('faq')">FAQ</button>
+        <button class="tab-button" id= "contact" onclick="showTab('contact us')">Contact Us</button>
+      </div>
+
+      <div class="aboutWindow" id="aboutWindow" >
+      <p style="padding: 10px; font-family: 'Montserrat', sans-serif; font-weight: bold; font-size: 24px;"> About Us </p>
+      <p style="padding: 10px;">
+        WhereTo is a place to discover the unknown. places you have never seen, never heard
+        And its all in this planet earth spinning around 
+        The only world we have ever known. 
+      </p>
+      <p>
+        WhereTo allows you to interactive with the globe that has destination all over the world
+        It gives you information of whats to offer at different places, and what kind of experience 
+        each place offers. You can have a look at anywhere on this globe.
+      </p>
+      <img src="./images/icons/mitty6.jpg"
+      width="300"
+      style="display: block; margin: 20px auto 0 auto; padding: 10px;">
+      <p style="padding: 20px;">
+        We beleive that everyone can travel the world, and experience the greatest aspects the world has to offer. 
+      </p>
+      <p style="padding: 15px;">
+        We want you to go on the adventure of yourn life on a budget friendly cost, while still exploring exotic and unique parts 
+        of the world that a unknown and fun!
+      </p>
+
+      <p style="padding: 20px;">
+        So what are you waiting for? 
+      
+      </p>
+
+
+      </div>
+
+    </div>
+    
+    
+</body>
+</html>

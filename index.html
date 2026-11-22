@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WhereTo</title>
+
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Trirong">
+
+    <style>
+      body {
+        margin: 0;
+        overflow: hidden;
+        background: transparent;
+      }
+
+      h1 {
+        background-color: black;
+        color: #a4a4a4;
+        padding: 10px;
+      }
+  
+
+    </style>
+    <script type="importmap">
+			{
+				"imports": {
+					"three": "https://cdn.jsdelivr.net/npm/three@0.161/build/three.module.js",
+          "jsm/": "https://cdn.jsdelivr.net/npm/three@0.161/examples/jsm/"
+        }
+			}
+		</script>
+  </head>
+  <body>
+    <button class="globe-button" id="globeButton"></button>
+    <button class="globe-button-2" id="globe-button-2"></button>
+
+    <div class="popupOverlay" id="popUpOverlay" ></div>
+
+    <div class="popupModal" id="popUpModal">
+      <button class="close-window-button" id="closeWindowButton">x</button>
+      <p style="padding-bottom: 15px;">Phuket, Thailand</p>
+      <img 
+        
+        src="./images/destinations/ktSWtwFU9hDEvrMxYzQGZm-1200-80.jpg" 
+        alt="Phuket, Thailand" 
+        style="width: 150px; display: block; margin: 0 auto; border-radius: 8px; margin-bottom: 10px; padding-bottom: 5px;">
+      <div style="display: inline-flex; gap: 70px; align-items: center; padding-bottom: 7px;">
+        <img 
+          src="./images/icons/beach-icon-512x441-ow4q6h9s.png"
+          style="width: 40px; height: auto; transform: translateX(7px);">
+        <img 
+          src="./images/icons/3119129.png"
+          style="width: 40px; height: auto;">
+        <img 
+          src="./images/icons/4856653.png"
+          style="width: 40px; height: auto; transform: translateX(-7px);">
+      </div>
+
+      <div style="display: inline-flex; gap: 60px; align-items: center; padding-bottom: 7px;">
+        <p style="width: 40px; height: auto;"> Beaches </p>
+        <p style="width: 40px; height: auto;"> Tikibars </p>
+        <p style="width: 40px; height: auto;"> Nightlife </p>
+      </div>
+      
+      <button class="flightsButton" id="flightsButton">Flights</button>
+    </div>
+
+    <div class="popupModal2" id="popupModal2">
+      <button class="close-window-button2" id="closeWindowButton2">x</button>
+      <p style="padding-bottom: 15px;">Panjin, China</p>
+      <img 
+        src="./images/icons/Panjin-Red-Beach-China.webp" 
+        alt="Panjin, China" 
+        style="width: 150px; display: block; margin: 0 auto; border-radius: 8px; margin-bottom: 10px; padding-bottom: 5px;">
+      <div style="display: inline-flex; gap: 70px; align-items: center; padding-bottom: 7px;">
+        <img 
+          src="./images/icons/9309055.png"
+          style="width: 40px; height: auto; transform: translateX(7px);">
+        <img 
+          src="./images/icons/8649468.png"
+          style="width: 40px; height: auto;">
+        <img 
+          src="./images/icons/9173952.png"
+          style="width: 40px; height: auto; transform: translateX(-7px);">
+    </div>
+
+      <div style="display: inline-flex; gap: 60px; align-items: center; padding-bottom: 7px;">
+        <p style="width: 40px; height: auto;"> Nature </p>
+        <p style="width: 40px; height: auto; margin-left: 10px;"> Trails </p>
+        <p style="width: 40px; height: auto;"> Camping </p>
+      </div>
+      
+      <button class="flightsButton2" id="flightsButton2">Flights</button>
+    </div>
+
+    <div class="popupModalFlights" id="popupModalFlights" >
+      <button class="close-window-button" id="closeWindowButtonFlights">x</button>
+      <button class="bookButton" id="bookButton">Book
+      </button>
+      <button class="backButton" id="backButton">
+        <img src="./images/icons/3114883.png" alt="Back" 
+        style="width: 20px; height: 20px; filter: invert(1) brightness(2); transform: scaleX(-1);">
+      </button>
+      <div style="display: flex; align-items: center; gap: 10px; margin-top: 30px;">
+        <img src="./images/icons/calendar-myi5mxd15bg9nr8rbd8csn.webp"
+        style="width: 50px; height: 50px; margin-top: 0;">
+        <p style="margin-top: 10px; font-size: 15px;">Mon 12th May - Friday 16th May</p>
+      </div>
+
+      <div style="display: flex; align-items: center; gap: 10px;">
+        <img src="./images/icons/plane-icon-png-images--pictures--becuo-8.png"
+        style="width: 50px; height: 50px; margin-top: 20px;">
+         <img src="./images/icons/Location-icon-design-on-transparent-background-PNG.png"
+        style="width: 50px; height: 50px; margin-top: 15px; margin-left: auto;">
+      </div>
+
+      <div style="display: flex; align-items: center; gap: 10px;">
+        <p style="width: 50px; height: 50px; margin-top: 10px;">BNE</p>
+        <p style="margin: 0 auto; text-align: center; margin-left: 45px; margin-bottom: 10px;">$400 Return</p>
+        <p style="width: 50px; height: 50px; margin-top: 15px; margin-left: auto;">HKT</p>
+         
+      </div>
+
+      <div style="display: flex; align-items: center; gap: 10px;">
+        <img src="./images/icons/227559937.webp" 
+        style="width: 50px; height: 50px; margin-top: -20px;">
+        <p style="margin: 0 auto; text-align: center; margin-left: 45px; margin-bottom: 20px;">The Grand Sala</p>
+        <p style="width: 50px; height: 50px; margin-top: 15px; margin-left: auto;">$180</p>
+      </div>
+      
+
+
+    </div>
+
+    <div class="popupModalFlights2" id="popupModalFlights2" >
+      <button class="close-window-button2" id="closeWindowButtonFlights2">x</button>
+      <button class="bookButton2" id="bookButton2">Book
+      </button>
+      <button class="backButton2" id="backButton2">
+        <img src="./images/icons/3114883.png" alt="Back" 
+        style="width: 20px; height: 20px; filter: invert(1) brightness(2); transform: scaleX(-1);">
+      </button>
+      <div style="display: flex; align-items: center; gap: 10px; margin-top: 30px;">
+        <img src="./images/icons/calendar-myi5mxd15bg9nr8rbd8csn.webp"
+        style="width: 50px; height: 50px; margin-top: 0;">
+        <p style="margin-top: 10px; font-size: 15px;">Mon 12th May - Friday 16th May</p>
+      </div>
+
+      <div style="display: flex; align-items: center; gap: 10px;">
+        <img src="./images/icons/plane-icon-png-images--pictures--becuo-8.png"
+        style="width: 50px; height: 50px; margin-top: 20px;">
+         <img src="./images/icons/Location-icon-design-on-transparent-background-PNG.png"
+        style="width: 50px; height: 50px; margin-top: 15px; margin-left: auto;">
+      </div>
+
+      <div style="display: flex; align-items: center; gap: 10px;">
+        <p style="width: 50px; height: 50px; margin-top: 10px;">BNE</p>
+        <p style="margin: 0 auto; text-align: center; margin-left: 45px; margin-bottom: 10px;">$400 Return</p>
+        <p style="width: 50px; height: 50px; margin-top: 15px; margin-left: auto;">PJN</p>
+         
+      </div>
+
+      <div style="display: flex; align-items: center; gap: 10px;">
+        <img src="./images/destinations/649551549.webp" 
+        style="width: 50px; height: 50px; margin-top: -20px;">
+        <p style="margin: 0 auto; text-align: center; margin-left: 45px; margin-bottom: 20px;">Panjin Xianghai</p>
+        <p style="width: 50px; height: 50px; margin-top: 15px; margin-left: auto;">$1000</p>
+      </div>
+      
+
+
+    </div>
+    
+    
+    <div class="popupModalBooked" id="popupModalBooked" >
+      <p>You Are Booked!</p>
+      <button class="close-window-button" id="closeWindowButtonBooked">x</button>
+      <div style="text-align: center;">
+        <img src="./images/icons/gettyimages-1396081944.jpeg"
+        style="width: 225px; height: 225px; padding-top: 20px; padding-bottom: 20px;">
+      </div>
+      <p>We hope you enjoy your trip.</p>
+    </div>
+
+    <div class="popupModalBooked2" id="popupModalBooked2" >
+      <p>You Are Booked!</p>
+      <button class="close-window-button2" id="closeWindowButtonBooked2">x</button>
+      <div style="text-align: center;">
+        <img src="./images/destinations/liaohe-delta.jpg"
+        style="width: 225px; height: 225px; padding-top: 20px; padding-bottom: 20px;">
+      </div>
+      <p>We hope you enjoy your trip.</p>
+    </div>
+
+    <div class="top-header">
+      <h1 class="p2">WhereTo</h1>
+      
+      <div class="tab-bar">
+        <button class="tab-button active" id= "earth" onclick="showTab('earth')">Earth</button>
+        <button class="tab-button active" id="about" onclick="showTab('about')">About</button>
+        <button class="tab-button" id="faq" onclick="showTab('faq')">FAQ</button>
+        <button class="tab-button" id= "contact" onclick="showTab('contact us')">Contact</button>
+      </div>
+
+    </div>
+
+
+    <button class='button pauseplay'></button>
+    <p> 
+      <i class="arrow left"></i>
+    </p>
+    <p>
+      <i class="arrow down"></i>
+    </p>
+    <p>
+      <i class="arrow up"></i>
+    </p>
+    <p>
+      <i class="arrow right"></i>
+    </p>
+    <script type="module" src="./js/script.js"></script>
+
+  <!-- Tab Contents -->
+    
+  </body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>WhereTo</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Trirong">
+<style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      height: 100%;
+    }
+    canvas {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+   <script type="importmap">
+			{
+				"imports": {
+					"three": "https://cdn.jsdelivr.net/npm/three@0.161/build/three.module.js",
+          "jsm/": "https://cdn.jsdelivr.net/npm/three@0.161/examples/jsm/"
+        }
+			}
+		</script>
+    <script type="module" src="./js/faq.js"></script>
+    <div class="top-header">
+      <h1 class="p2">WhereTo</h1>
+      
+      <div class="tab-bar">
+        <button class="tab-button active" id= "earth" onclick="showTab('earth')">Earth</button>
+        <button class="tab-button active" id="about" onclick="showTab('about')">About</button>
+        <button class="tab-button" id="faq" onclick="showTab('faq')">FAQ</button>
+        <button class="tab-button" id= "contact" onclick="showTab('contact us')">Contact Us</button>
+      </div>
+
+    </div>
+    <div class="faqWindow" id="faqWindow" >
+      <p> FAQ </p>
+      <input type="text" id="faqSearch" placeholder="Search FAQs..." />
+      <div class="faqItem">
+        
+        <button class="faqQuestion">
+          How do stop the globe rotating?
+          <span class="dropdown-arrow">▼</span>
+          </button>
+        <div class="faqAnswer">
+          <p>Press the spacebar or the pause button on the bottom right corner</p>
+        </div>
+      </div>
+      <div class="faqItem">
+        <button class="faqQuestion">
+          Do I need to step up my credit card details?
+          <span class="dropdown-arrow">▼</span>
+        </button>
+        <div class="faqAnswer">
+          <p> You don't! You are happy to simply browse destinations. </p>
+        </div>
+      </div>
+      <p id="noMatchMessage" style="display:none; color: rgb(0, 0, 0); margin-top: 10px;">
+      Your question is not on our FAQ. Click on the 'Contact' tab to get in touch with WhereTo and we will assist you.
+      </p>
+    </div>
+    
+</body>
+</html>
